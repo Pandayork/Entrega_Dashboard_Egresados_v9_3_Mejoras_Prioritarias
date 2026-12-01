@@ -1,0 +1,8 @@
+# Basado en paleta corporativa UTA (Manual de Normas Gráficas 2017).
+[theme]
+base = "light"
+primaryColor = "#303880"
+backgroundColor = "#F4F6FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#22243D"
+font = "sans serif"

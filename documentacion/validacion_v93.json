@@ -1,0 +1,41 @@
+{
+  "version": "9.3",
+  "fecha": "2026-10-29",
+  "encuestas_de_prueba": 20,
+  "pruebas_integrales": 12,
+  "pruebas_aprobadas": 12,
+  "prioridades": [
+    {
+      "codigo": "P04",
+      "favorabilidad": 60.0
+    },
+    {
+      "codigo": "P02",
+      "favorabilidad": 75.0
+    }
+  ],
+  "laboral": {
+    "en_educacion": {
+      "n": 9,
+      "pct": 45.0
+    },
+    "otra_area": {
+      "n": 8,
+      "pct": 40.0
+    },
+    "no_trabaja": {
+      "n": 3,
+      "pct": 15.0
+    }
+  },
+  "prueba_responsive_estatica_px": [
+    1440,
+    900,
+    768,
+    390,
+    320
+  ],
+  "pdf_paginas": 3,
+  "base_original_modificada": false,
+  "streamlit_visual_real": "pendiente"
+}
