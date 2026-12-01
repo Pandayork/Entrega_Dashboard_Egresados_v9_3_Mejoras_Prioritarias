@@ -13,7 +13,7 @@ from respaldo_egresados import respaldar_a_memoria, listar_respaldos, comprobar_
 from diagnostico_sistema_v8 import verificar_base
 from ui_uta import aplicar_tema, portada, seccion, aviso, AZUL, CELESTE
 
-st.set_page_config(page_title='Administración de Egresados | UTA', page_icon='🔐', layout='wide')
+#st.set_page_config(page_title='Administración de Egresados | UTA', page_icon='🔐', layout='wide')
 aplicar_tema()
 portada('Administración de encuestas',
         'Importación de respuestas, revisión de calidad, respaldos y mantenimiento del registro.',
